@@ -1,4 +1,6 @@
 {
+    "reprint-txn-receipt-payment": {
+    },
     "crowd-funding-deposit": {
         "phoneNumber": "string",
         "amount": "string",
@@ -8,7 +10,7 @@
         "tokenNumber": "string"
     },
     "reprint-txn-receipt": {
-        "operatorCode": "string"
+        "operatorCode": "string|optional"
     },
     "tontine-group-withdrawal": {
         "phoneNumber": "string",
@@ -779,6 +781,10 @@
         "agentCode": "string",
         "outletCode": "string",
         "operatorCode": "string"
+    },
+    "reprint-txn-receipt-payment-charges": {
+        "phoneNumber": "string|length:12",
+        "floatAccount": "string"
     },
     "crowd-funding-deposit-charges": {
         "phoneNumber": "string|length:12",

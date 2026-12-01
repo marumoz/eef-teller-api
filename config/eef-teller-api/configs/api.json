@@ -94,6 +94,32 @@
 					}
 				}
 			},
+			"reprint-txn-receipt-payment": {
+				"request": {
+					"field0": "0200",
+					"field2": "__phoneNumber",
+					"field3": "391000",
+					"field4": "0",
+					"field24": "MM",
+					"field68": "Receipt request",
+					"field100": "TXN_REPRINT_RECEIPT",
+					"field101": "__outletCode",
+					"field102": "__floatAccount",
+					"field104": "__agentCode",
+					"field105": "__operatorCode"
+				},
+				"response": {
+					"status": {
+						"field": "field39",
+						"matches": [
+							"00"
+						],
+						"error": {
+							"message": "field48"
+						}
+					}
+				}
+			},
 			"reprint-txn-receipt": {
 				"override-source": "txn-receipt",
 				"remove-template": true,
@@ -102,7 +128,8 @@
                     "endDate": "__dateTo",
                     "operatorNumber": "__operatorCode",
                     "txnType": "__txnType",
-                    "channel": "__channel"
+                    "channel": "__channel",
+                    "referenceNo": "__referenceNumber"
 				},
 				"response": {
 					"status": {
@@ -481,6 +508,7 @@
 					"field3": "500000",
 					"field4": "__totalAmount",
 					"field24": "MB",
+					"field38": "__presentmentRef",
 					"field65": "__combinedCodes",
 					"field68": "Bill Payment",
 					"field70": "__idType",
@@ -3107,6 +3135,30 @@
 					"field120": "__phoneNumber",
 					"field125": "__agentName",
 					"branch102": "__branchCode"
+				},
+				"response": {
+					"status": {
+						"field": "field39",
+						"matches": [
+							"00"
+						],
+						"error": {
+							"message": "field48"
+						}
+					}
+				}
+			},
+			"reprint-txn-receipt-payment-charges": {
+				"request": {
+					"field0": "0100",
+					"field2": "__phoneNumber",
+					"field3": "150000",
+					"field4": "0",
+					"field24": "MM",
+					"field73": "391000",
+					"field74": "TXN_REPRINT_RECEIPT",
+					"field100": "CHARGE_LOOKUP",
+					"field102": "__floatAccount"
 				},
 				"response": {
 					"status": {

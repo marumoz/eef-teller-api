@@ -875,6 +875,9 @@ module.exports = {
 			try {
     
 				//add posthooks - data - add, change - if dont require formatter
+                if(reqData && reqData.transactionType === "reprint-txn-receipt" && Array.isArray(data.data)){
+                    data.data = data.data.filter((entry) => entry && entry.Status_Code === '00' && entry.Amount )
+                }
 				if(reqData && reqData.transactionType && data && data["field39"]){
 					switch (reqData.transactionType) {
 						case "account-lookup-validation":

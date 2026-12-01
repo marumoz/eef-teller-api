@@ -6,4 +6,25 @@ test
 .vscode
 
 config
+
+.git
+.gitignore
+.env
+.env.*
 env.json
+env.*
+
+# Logs
+logs
+*.log
+
+# Tests and coverage
+test
+coverage
+
+# Documentation
+README.md
+
+# OS files
+.DS_Store
+Thumbs.db

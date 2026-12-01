@@ -1,7 +1,5 @@
 # reusable service configuration
 x-teller-api-common-services: &teller-api-common-services
-  build:
-    context: .
   image: pascaleef/eef-teller-api:dev
   env_file: docker-compose.env
   depends_on:
